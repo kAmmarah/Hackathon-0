@@ -47,3 +47,7 @@ npm start
 ## License
 
 MIT
+
+---
+
+Created by [Ammara Dawood](https://github.com/kAmmarah) · [Hackathon-0](https://github.com/kAmmarah/Hackathon-0)
