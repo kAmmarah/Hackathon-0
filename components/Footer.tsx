@@ -45,9 +45,23 @@ export function Footer() {
           Building Autonomous Digital FTEs (2026). Local-first, agent-driven, human-in-the-loop.
         </p>
 
+        <p className="mt-2 text-sm text-zinc-500 dark:text-zinc-400">
+          Created by{' '}
+          <a
+            href="https://github.com/kAmmarah"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-medium text-teal-600 dark:text-teal-400 hover:underline"
+          >
+            Ammara Dawood
+          </a>
+        </p>
+
         <div className="mt-6 flex gap-4">
           <a
-            href="#"
+            href="https://github.com/kAmmarah/Hackathon-0"
+            target="_blank"
+            rel="noopener noreferrer"
             className="text-zinc-500 hover:text-zinc-700 dark:text-zinc-400 dark:hover:text-zinc-200"
             aria-label="GitHub"
           >
