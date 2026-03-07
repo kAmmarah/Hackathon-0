@@ -26,9 +26,18 @@ export function AIChatWidget() {
 
         // Simulate AI response
         setTimeout(() => {
+            let responseContent = `I have received: "${currentInput}". To securely execute this action, please ensure I have the correct MCP permissions or connect me via your backend.`;
+
+            const lowerInput = currentInput.toLowerCase().trim();
+            if (['hi', 'hello', 'hey', 'greetings'].includes(lowerInput)) {
+                responseContent = "Hello there! How can I assist you with your workflows today?";
+            } else if (lowerInput.includes('help')) {
+                responseContent = "I can help you monitor emails, manage Odoo invoices, post to LinkedIn, or handle files in your Vault. What would you like to do?";
+            }
+
             setMessages(prev => [...prev, {
                 role: 'assistant',
-                content: `I have received: "${currentInput}". To securely execute this action, please ensure I have the correct MCP permissions or connect me via your backend.`
+                content: responseContent
             }]);
         }, 1000);
     };
@@ -79,8 +88,8 @@ export function AIChatWidget() {
                             >
                                 <div
                                     className={`max-w-[85%] rounded-2xl px-4 py-2.5 text-sm leading-relaxed shadow-sm ${msg.role === 'user'
-                                            ? 'bg-teal-600 text-white rounded-br-sm'
-                                            : 'bg-white dark:bg-zinc-800 border border-zinc-100 dark:border-zinc-700 text-zinc-800 dark:text-zinc-200 rounded-bl-sm'
+                                        ? 'bg-teal-600 text-white rounded-br-sm'
+                                        : 'bg-white dark:bg-zinc-800 border border-zinc-100 dark:border-zinc-700 text-zinc-800 dark:text-zinc-200 rounded-bl-sm'
                                         }`}
                                 >
                                     {msg.content}
