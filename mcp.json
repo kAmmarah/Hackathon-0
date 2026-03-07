@@ -1,0 +1,37 @@
+{
+    "servers": [
+        {
+            "name": "email",
+            "command": "node",
+            "args": [
+                "/Users/ammarah/Desktop/Hackathon-0/mcp-servers/email-mcp/index.js"
+            ],
+            "env": {
+                "GMAIL_CREDENTIALS": "/Users/ammarah/Desktop/Hackathon-0/credentials.json"
+            }
+        },
+        {
+            "name": "odoo",
+            "command": "node",
+            "args": [
+                "/Users/ammarah/Desktop/Hackathon-0/mcp-servers/odoo-mcp/index.js"
+            ],
+            "env": {
+                "ODOO_URL": "http://localhost:8069",
+                "ODOO_DB": "odoo_db",
+                "ODOO_USER": "admin",
+                "ODOO_PASSWORD": "admin"
+            }
+        },
+        {
+            "name": "browser",
+            "command": "npx",
+            "args": [
+                "@anthropic/browser-mcp"
+            ],
+            "env": {
+                "HEADLESS": "true"
+            }
+        }
+    ]
+}
