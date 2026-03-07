@@ -13,6 +13,7 @@ Your life and business on autopilot. Local-first, agent-driven, human-in-the-loo
    - `gmail_watcher.py`: Fetches unread emails (with mock support if credentials absent).
    - `whatsapp_watcher.py`: Playwright-based watcher monitoring urgent WhatsApp messages.
 2. **Action Layer (MCP & Skills)**
+   - High-Professional Global AI Chatbot UI (with voice input capabilities, responsive glassmorphism, and accessibility compliance).
    - Odoo Community JSON-RPC via `odoo-mcp/index.js` (gets/creates invoices & journal entries).
    - Email MCP via `email-mcp/index.js` (Mocked for safety).
    - LinkedIn Poster (`linkedin_poster.py`) for automated social media.

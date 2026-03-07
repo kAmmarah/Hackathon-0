@@ -6,8 +6,12 @@ export default function HomePage() {
   return (
     <div>
       {/* Hero */}
-      <section className="relative overflow-hidden border-b border-zinc-200 dark:border-zinc-800 bg-gradient-to-b from-teal-50/50 to-transparent dark:from-teal-950/20">
-        <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 sm:py-28">
+      <section
+        className="relative overflow-hidden border-b border-zinc-200 dark:border-zinc-800"
+        style={{ backgroundImage: "url('/hero_bg.png')", backgroundSize: 'cover', backgroundPosition: 'center' }}
+      >
+        <div className="absolute inset-0 bg-white/80 dark:bg-zinc-950/80 backdrop-blur-sm"></div>
+        <div className="relative mx-auto max-w-6xl px-4 py-20 sm:px-6 sm:py-28">
           <h1 className="text-4xl font-bold tracking-tight text-zinc-900 dark:text-zinc-100 sm:text-5xl md:text-6xl">
             Personal AI Employee
           </h1>
