@@ -10,14 +10,7 @@ const navLinks = [
   { href: '/', label: 'Home' },
   { href: '/concept', label: 'Concept' },
   { href: '/digital-fte', label: 'Digital FTE' },
-  { href: '/architecture', label: 'Architecture' },
-  { href: '/hackathon', label: 'Hackathon' },
-  { href: '/meetings', label: 'Meetings' },
-  { href: '/stack', label: 'Stack' },
-  { href: '/security', label: 'Security' },
-  { href: '/example', label: 'Example' },
-  { href: '/resources', label: 'Resources' },
-  { href: '/submission', label: 'Submission' },
+  { href: '/hackathon', label: 'Tiers' },
 ];
 
 export function Header() {
@@ -40,11 +33,10 @@ export function Header() {
             <Link
               key={link.href}
               href={link.href}
-              className={`px-3 py-2 text-sm font-medium rounded-md transition-colors ${
-                pathname === link.href
+              className={`px-3 py-2 text-sm font-medium rounded-md transition-colors ${pathname === link.href
                   ? 'text-teal-600 dark:text-teal-400 bg-teal-50 dark:bg-teal-950/50'
                   : 'text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 hover:bg-zinc-100 dark:hover:bg-zinc-800'
-              }`}
+                }`}
             >
               {link.label}
             </Link>
@@ -71,11 +63,10 @@ export function Header() {
                 key={link.href}
                 href={link.href}
                 onClick={() => setMobileOpen(false)}
-                className={`px-4 py-3 text-sm font-medium rounded-md ${
-                  pathname === link.href
+                className={`px-4 py-3 text-sm font-medium rounded-md ${pathname === link.href
                     ? 'text-teal-600 dark:text-teal-400 bg-teal-50 dark:bg-teal-950/50'
                     : 'text-zinc-600 dark:text-zinc-400'
-                }`}
+                  }`}
               >
                 {link.label}
               </Link>

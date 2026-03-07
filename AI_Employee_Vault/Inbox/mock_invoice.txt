@@ -1,0 +1,6 @@
+Invoice #5102
+Vendor: Mock Supplier Inc.
+Date: 2026-03-08
+Total: $1,250.00
+
+Please process this invoice as soon as possible.

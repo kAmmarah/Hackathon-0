@@ -10,7 +10,6 @@ export default function HomePage() {
         <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 sm:py-28">
           <h1 className="text-4xl font-bold tracking-tight text-zinc-900 dark:text-zinc-100 sm:text-5xl md:text-6xl">
             Personal AI Employee
-            <span className="block text-teal-600 dark:text-teal-400">Hackathon 0</span>
           </h1>
           <p className="mt-6 max-w-2xl text-xl text-zinc-600 dark:text-zinc-400">
             Your life and business on autopilot. Local-first, agent-driven, human-in-the-loop.
@@ -20,20 +19,8 @@ export default function HomePage() {
               href="/hackathon"
               className="inline-flex items-center gap-2 rounded-lg bg-teal-600 px-6 py-3 font-semibold text-white shadow-lg hover:bg-teal-700 transition-colors"
             >
-              Join the Hackathon
+              Explore Tiers
               <ArrowRight className="h-4 w-4" />
-            </Link>
-            <Link
-              href="/architecture"
-              className="inline-flex items-center gap-2 rounded-lg border border-zinc-300 dark:border-zinc-700 bg-white dark:bg-zinc-900 px-6 py-3 font-semibold text-zinc-900 dark:text-zinc-100 hover:bg-zinc-50 dark:hover:bg-zinc-800 transition-colors"
-            >
-              View Architecture
-            </Link>
-            <Link
-              href="/stack"
-              className="inline-flex items-center gap-2 rounded-lg border border-zinc-300 dark:border-zinc-700 bg-white dark:bg-zinc-900 px-6 py-3 font-semibold text-zinc-900 dark:text-zinc-100 hover:bg-zinc-50 dark:hover:bg-zinc-800 transition-colors"
-            >
-              Learn the Stack
             </Link>
           </div>
         </div>
@@ -50,14 +37,12 @@ export default function HomePage() {
         </p>
       </section>
 
-      {/* Why 2026 */}
+      {/* Why Now */}
       <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-        <h2 className="text-2xl font-bold text-zinc-900 dark:text-zinc-100">Why This Matters in 2026</h2>
+        <h2 className="text-2xl font-bold text-zinc-900 dark:text-zinc-100">Why This Matters</h2>
         <p className="mt-4 max-w-3xl text-zinc-600 dark:text-zinc-400 leading-relaxed">
           We're past the chatbot era. The next wave is autonomous digital workers that integrate into your
-          systems, learn your workflows, and execute tasks 24/7. This hackathon bridges research and practice—
-          giving university faculty, students, and builders the tools to design, deploy, and evaluate these
-          next-gen agents.
+          systems, learn your workflows, and execute tasks 24/7.
         </p>
       </section>
 
@@ -120,15 +105,8 @@ export default function HomePage() {
                 href="/hackathon"
                 className="inline-flex items-center gap-2 rounded-lg bg-teal-600 px-5 py-2.5 font-semibold text-white hover:bg-teal-700 transition-colors"
               >
-                Join Hackathon
+                View Features & Tiers
                 <ArrowRight className="h-4 w-4" />
-              </Link>
-              <Link
-                href="/resources"
-                className="inline-flex items-center gap-2 rounded-lg border border-zinc-300 dark:border-zinc-700 px-5 py-2.5 font-semibold text-zinc-900 dark:text-zinc-100 hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors"
-              >
-                <BookOpen className="h-4 w-4" />
-                Resources
               </Link>
             </div>
           </div>

@@ -9,7 +9,7 @@ export function Footer() {
           <div className="flex items-center gap-2">
             <Cpu className="h-5 w-5 text-teal-600 dark:text-teal-400" />
             <span className="font-semibold text-zinc-900 dark:text-zinc-100">
-              Personal AI Employee Hackathon
+              Personal AI Employee
             </span>
           </div>
 
@@ -21,22 +21,16 @@ export function Footer() {
               Concept
             </Link>
             <Link
-              href="/architecture"
+              href="/digital-fte"
               className="text-zinc-600 dark:text-zinc-400 hover:text-teal-600 dark:hover:text-teal-400"
             >
-              Architecture
+              Digital FTE
             </Link>
             <Link
               href="/hackathon"
               className="text-zinc-600 dark:text-zinc-400 hover:text-teal-600 dark:hover:text-teal-400"
             >
-              Hackathon
-            </Link>
-            <Link
-              href="/resources"
-              className="text-zinc-600 dark:text-zinc-400 hover:text-teal-600 dark:hover:text-teal-400"
-            >
-              Resources
+              Tiers
             </Link>
           </nav>
         </div>
